@@ -8,13 +8,10 @@ void swap(int *x, int *y) {
 	*x ^= *y;
 }
 
-void select_sort(string *arr, int n)
-{
-	for (int i = 0; i < n / 2; i++)
-	{
+void select_sort(string *arr, int n) {
+	for (int i = 0; i < n / 2; i++) {
 		int min_id = i, max_id = i;
-		for (int j = i; j < n - i; j++)
-		{
+		for (int j = i; j < n - i; j++) {
 			if (arr[j] > arr[max_id])
 				max_id = j;
 			if (arr[j] < arr[min_id])

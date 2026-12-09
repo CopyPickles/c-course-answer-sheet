@@ -5,8 +5,8 @@ int main() {
 	int a, b;
 	cin >> a >> b;
 	int *ap = &a, *bp = &b;
-	if (a < b){
-		int * tmp = ap;
+	if (a < b) {
+		int *tmp = ap;
 		ap = bp;
 		bp = tmp;
 	}

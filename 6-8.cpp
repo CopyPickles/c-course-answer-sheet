@@ -1,24 +1,19 @@
 
-//StudybarCommentBegin
-#include<stdio.h>
-int main()
-{
-	double equation(double x,int n);
+// StudybarCommentBegin
+#include <stdio.h>
+int main() {
+	double equation(double x, int n);
 	int n;
 	double x;
-	scanf("%lf%d",&x,&n);
-	printf("%.4f\n",equation(x,n));
+	scanf("%lf%d", &x, &n);
+	printf("%.4f\n", equation(x, n));
 	return 0;
 }
-//StudybarCommentEnd
-
+// StudybarCommentEnd
 
 #include <iomanip>
 #include <iostream>
 using namespace std;
-
-
-
 
 double q_pow(double a, int b) { // a^b
 	double res = 1;
@@ -50,4 +45,3 @@ double equation(double x, int n) {
 	}
 	return res;
 }
-
