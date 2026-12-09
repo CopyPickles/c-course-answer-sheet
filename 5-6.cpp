@@ -15,7 +15,7 @@ int main() {
 	}
 
 	if (!--m) {
-		cout << d + 31 ;
+		cout << d + 31;
 		return 0;
 	}
 
