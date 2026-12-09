@@ -1,2 +1,2 @@
-#include<iostream>
-int main(){std::cout << 5050;}
+#include <iostream>
+int main() { std::cout << 5050; }

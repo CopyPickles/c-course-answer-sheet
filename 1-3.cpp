@@ -1,33 +1,33 @@
-#include<stdio.h>
+#include <stdio.h>
 
 int main()
 
 {
 
-         int max(int x,int y);
+	int max(int x, int y);
 
-         int a,b,c;
+	int a, b, c;
 
-         scanf("%d,%d",&a,&b);
+	scanf("%d,%d", &a, &b);
 
-         c=max(a,b);
+	c = max(a, b);
 
-         printf("max=%d\n",c);
+	printf("max=%d\n", c);
 
-         return 0;
-
+	return 0;
 }
 
- int max(int x,int y)
+int max(int x, int y)
 
 {
 
-         int z;
+	int z;
 
-         if(x>y)  z=x;
+	if (x > y)
+		z = x;
 
-         else  z=y;
+	else
+		z = y;
 
-         return (z);
-
+	return (z);
 }

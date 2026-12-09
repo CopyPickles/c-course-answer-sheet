@@ -7,9 +7,10 @@ int main() {
 	int b = a;
 	int sum = 0;
 	int len = 0;
-	while(b){
-		sum += b%10;
-		len++;b/=10;
+	while (b) {
+		sum += b % 10;
+		len++;
+		b /= 10;
 	}
 	cout << sum;
 }

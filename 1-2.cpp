@@ -1,19 +1,18 @@
-#include<stdio.h>
+#include <stdio.h>
 
 int main()
 
 {
 
-         int a,b,sum;
+	int a, b, sum;
 
-         a=123;
+	a = 123;
 
-         b=456;
+	b = 456;
 
-         sum=a+b;
+	sum = a + b;
 
-         printf("sum is %d",sum);
+	printf("sum is %d", sum);
 
-         return 0;
-
+	return 0;
 }
